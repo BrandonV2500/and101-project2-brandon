@@ -25,12 +25,12 @@
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
-        <activity android:name=".ui.HelloWorldActivity"/>
-        <activity android:name=".ui.NumSumActivity"/>
-        <activity android:name=".ui.CurrentDayActivity"/>
-        <activity android:name=".ui.RandomColorActivity"/>
-        <activity android:name=".ui.PrintListActivity"/>
-        <activity android:name=".ui.FavoriteNumber"/>
+        <activity android:name=".ui.HelloWorldActivity" android:exported="true"/>
+        <activity android:name=".ui.NumSumActivity" android:exported="true"/>
+        <activity android:name=".ui.CurrentDayActivity" android:exported="true"/>
+        <activity android:name=".ui.RandomColorActivity" android:exported="true"/>
+        <activity android:name=".ui.PrintListActivity" android:exported="true"/>
+        <activity android:name=".ui.FavoriteNumber" android:exported="true"/>
     </application>
 
 </manifest>
