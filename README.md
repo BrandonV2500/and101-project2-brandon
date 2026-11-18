@@ -33,7 +33,7 @@ The following EXTRA features are implemented:
 
 Here's a video / GIF that demonstrates all of the app's implemented features:
 
-<img src="https://imgur.com/a/project-2-lAgsRiu.gif" title="Video Demo" width="300" alt="Video Demo" />
+<img src="https://i.imgur.com/lAgsRiu.gif" title="Video Demo" width="300" alt="Video Demo" />
 
 Direct link to demo: [Watch Kotlin Debug-a-thon Demo](https://imgur.com/a/lAgsRiu)
 
