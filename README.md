@@ -33,9 +33,11 @@ The following EXTRA features are implemented:
 
 Here's a video / GIF that demonstrates all of the app's implemented features:
 
-[Watch Kotlin Debug-a-thon Demo](https://imgur.com/a/lAgsRiu)
+<img src="https://i.imgur.com/lAgsRiu.gif" title="Video Demo" width="300" alt="Video Demo" />
 
-GIF created with **N-Studio and Imgur**.
+Direct link to demo: [Watch Kotlin Debug-a-thon Demo](https://imgur.com/a/lAgsRiu)
+
+GIF created with **[N-Studio, Imgur]**
 
 ## Notes
 
